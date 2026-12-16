@@ -61,7 +61,7 @@ jobs:
         uses: ./.github/actions/save-ccache
 
   build-ios-from-source:
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -113,7 +113,7 @@ jobs:
   # the slice the example app runs on and proves the prebuilt path with it.
   # (All slices are packaged together by the release and sync workflows.)
   build-ios-frameworks:
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -165,7 +165,7 @@ jobs:
         uses: ./.github/actions/save-ccache
 
   build-ios-framework-slices:
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     strategy:
       fail-fast: false
       matrix:
